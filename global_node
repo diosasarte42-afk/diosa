@@ -1,0 +1,10 @@
+let count = setInterval(()=>{
+    console.log("hello students")
+    count++;
+
+    if(count === 6){
+
+        clearInterval(intervalId)
+
+    }
+},1000)
